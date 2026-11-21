@@ -23,6 +23,7 @@ replay_pid*
 
 #Maven
 /target/
+*.versionsBackup
 
 #Eclipse
 .project
