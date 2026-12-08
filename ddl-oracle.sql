@@ -11,6 +11,7 @@ GRANT CREATE TABLE             TO myschema;
 GRANT CREATE VIEW              TO myschema;
 GRANT CREATE MATERIALIZED VIEW TO myschema;
 GRANT UNLIMITED TABLESPACE     TO myschema;
+GRANT CREATE PUBLIC SYNONYM    TO myschema;
 
 CREATE USER myschema_appl IDENTIFIED BY /****/;
 GRANT CREATE SESSION TO myschema_appl;
@@ -216,6 +217,16 @@ ROW STORE COMPRESS ADVANCED
 TABLESPACE myschema_data;
 
 GRANT SELECT, INSERT, DELETE ON myschema.sevenzip_archive_entries TO myschema_appl;
+
+
+CREATE PUBLIC SYNONYM zip_archive_entries      FOR music.zip_archive_entries;
+CREATE PUBLIC SYNONYM rar_archive_entries      FOR music.rar_archive_entries;
+CREATE PUBLIC SYNONYM sevenzip_archive_entries FOR music.sevenzip_archive_entries;
+CREATE PUBLIC SYNONYM archive_entries          FOR music.archive_entries;
+CREATE PUBLIC SYNONYM zip_archives             FOR music.zip_archives;
+CREATE PUBLIC SYNONYM rar_archives             FOR music.rar_archives;
+CREATE PUBLIC SYNONYM sevenzip_archives        FOR music.sevenzip_archives;
+CREATE PUBLIC SYNONYM archives                 FOR music.archives;
 
 
 --TRUNCATE TABLE myschema.zip_archive_entries      DROP ALL STORAGE;
