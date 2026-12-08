@@ -8,8 +8,8 @@
          e.compressed_size,
          e.ratio_percent,
          e.crc
-    FROM myschema.archives a
-         JOIN myschema.archive_entries e ON a.archive_id = e.archive_id
+    FROM archives a
+         JOIN archive_entries e ON a.archive_id = e.archive_id
    WHERE     UPPER(a.archive_name) LIKE UPPER('%%')
          /*
          AND UPPER(e.entry_name) NOT LIKE '%.JP%G'
