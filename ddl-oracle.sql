@@ -10,8 +10,8 @@ GRANT CREATE SEQUENCE          TO myschema;
 GRANT CREATE TABLE             TO myschema;
 GRANT CREATE VIEW              TO myschema;
 GRANT CREATE MATERIALIZED VIEW TO myschema;
-GRANT UNLIMITED TABLESPACE     TO myschema;
 GRANT CREATE PUBLIC SYNONYM    TO myschema;
+GRANT UNLIMITED TABLESPACE     TO myschema;
 
 CREATE USER myschema_appl IDENTIFIED BY /****/;
 GRANT CREATE SESSION TO myschema_appl;
